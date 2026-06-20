@@ -1,0 +1,10 @@
+venv/
+webenv/
+__pycache__/
+.env
+users/
+exports/
+*.xlsx
+*.pdf
+*.pt
+*.mp4
