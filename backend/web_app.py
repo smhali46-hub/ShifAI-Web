@@ -58,6 +58,7 @@ else:
 category = st.sidebar.selectbox(
     "Select Category",
     [
+        "Home",
         "User Management",
         "Profile",
         "Dashboard & Reports",
@@ -107,9 +108,41 @@ def get_workout_summary(df):
 
 
 # ==========================
+# Home
+# ==========================
+if category == "Home":
+
+    st.title("💪 Welcome to ShifAI")
+    st.subheader("AI Gym Fitness Assistant")
+
+    st.write("""
+    ShifAI helps users track workouts, monitor nutrition, generate AI fitness advice,
+    follow workout schedules, view analytics, and manage progress from one web app.
+    """)
+
+    h1, h2, h3 = st.columns(3)
+
+    h1.metric("AI Coach", "Enabled")
+    h2.metric("Nutrition", "Active")
+    h3.metric("Reports", "Ready")
+
+    st.subheader("Main Features")
+
+    st.write("✅ User Login & Profile")
+    st.write("✅ Dashboard & Progress Reports")
+    st.write("✅ Nutrition Analyzer")
+    st.write("✅ AI Fitness Coach")
+    st.write("✅ Workout Scheduler")
+    st.write("✅ Admin Panel")
+
+    st.info("Use the sidebar menu to navigate.")
+
+    st.caption("ShifAI Web Edition | Developed by Mohamed Hasan")
+
+# ==========================
 # User Management
 # ==========================
-if category == "User Management":
+elif category == "User Management":
 
     st.subheader("👤 User Management")
 
